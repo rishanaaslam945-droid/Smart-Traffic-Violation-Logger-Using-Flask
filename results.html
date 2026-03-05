@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<table class="table table-bordered">
+
+<tr>
+<th>Vehicle</th>
+<th>Violation</th>
+<th>Fine</th>
+<th>Status</th>
+<th>QR</th>
+<th>Action</th>
+</tr>
+
+{% for r in records %}
+
+<tr>
+
+<td>{{r.vehicle_number}}</td>
+<td>{{r.violation_type}}</td>
+<td>{{r.fine_amount}}</td>
+<td>{{r.status}}</td>
+
+<td>
+<img src="/static/qr_{{r.id}}.png" width="80">
+</td>
+
+<td>
+
+<a class="btn btn-info btn-sm" href="/status/{{r.id}}">View</a>
+
+{% if r.status=="Unpaid" %}
+<a class="btn btn-success btn-sm" href="/pay/{{r.id}}">Mark Paid</a>
+{% endif %}
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}

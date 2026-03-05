@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h4>Violation Details</h4>
+
+Vehicle: {{record.vehicle_number}} <br>
+Violation: {{record.violation_type}} <br>
+Location: {{record.location}} <br>
+Date: {{record.date}} <br>
+Fine: {{record.fine_amount}} <br>
+Status: {{record.status}} <br>
+
+{% endblock %}

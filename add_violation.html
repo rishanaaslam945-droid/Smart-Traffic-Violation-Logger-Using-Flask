@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h3>Add Traffic Violation</h3>
+
+<form method="POST">
+
+<label>Vehicle Number</label>
+<input class="form-control" name="vehicle" required>
+
+<br>
+
+<label>Violation Type</label>
+<input class="form-control" name="violation" required>
+
+<br>
+
+<label>Location</label>
+<input class="form-control" name="location" required>
+
+<br>
+
+<label>Date</label>
+<input type="date" class="form-control" name="date" required>
+
+<br>
+
+<label>Fine Amount</label>
+<input type="number" class="form-control" name="fine" required>
+
+<br>
+
+<button class="btn btn-primary">Add Violation</button>
+
+</form>
+
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h4>Search Vehicle Violations</h4>
+
+<form action="/search" method="POST">
+
+<input class="form-control"
+name="vehicle"
+placeholder="Enter Vehicle Number"
+required>
+
+<br>
+
+<select class="form-control" name="type">
+
+<option value="">All Violations</option>
+<option>No Helmet</option>
+<option>Overspeeding</option>
+<option>Signal Jump</option>
+
+</select>
+
+<br>
+
+<button class="btn btn-success">Search</button>
+
+</form>
+
+{% endblock %}
